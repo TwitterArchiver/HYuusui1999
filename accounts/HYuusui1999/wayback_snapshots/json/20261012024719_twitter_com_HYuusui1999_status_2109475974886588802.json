@@ -1,0 +1,428 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1878681729407356928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1169275072206389248",
+          "name": "Baidu"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1169275072206389248",
+          "name": "Baidu"
+        }
+      }
+    ],
+    "conversation_id": "2109475974886588802",
+    "created_at": "2026-10-12T02:47:19.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T03:47:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109475974886588802"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "994208371040337921",
+          "start": 3,
+          "username": "litztsong"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109475974886588802",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109397486024745469",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @litztsong: 我的天\n日本反跨的人居然觉得这是在仇恨女性，甚至觉得这是在骂人\n对我这种从小就在审查不严格的年代上百度贴吧的人，这种想法的简直不可思议\n因为这些语言，简直就像身体正被约束带绑着，只能做出软绵绵的回击一样\n在我看来连攻击都算不上，只能算得上谴责… h…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109397447156051968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUYVzVfaMAAOIW1.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109397447156101120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUYVzVfa8AALPnv.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109397447156129792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUYVzVfbYAAT9it.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1878681729407356928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2109475974886588802",
+        "created_at": "2026-10-12T02:47:19.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T03:47:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109475974886588802"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "994208371040337921",
+              "start": 3,
+              "username": "litztsong"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109475974886588802",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109397486024745469",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @litztsong: 我的天\n日本反跨的人居然觉得这是在仇恨女性，甚至觉得这是在骂人\n对我这种从小就在审查不严格的年代上百度贴吧的人，这种想法的简直不可思议\n因为这些语言，简直就像身体正被约束带绑着，只能做出软绵绵的回击一样\n在我看来连攻击都算不上，只能算得上谴责… h…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109397447156051968",
+            "3_2109397447156101120",
+            "3_2109397447156129792"
+          ]
+        },
+        "author_id": "994208371040337921",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2109397486024745469",
+        "created_at": "2026-10-11T21:35:26.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T22:35:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109397486024745469"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KBiRbS66GG",
+              "end": 145,
+              "expanded_url": "https://x.com/litztsong/status/2109397486024745469/photo/1",
+              "media_key": "3_2109397447156051968",
+              "start": 122,
+              "url": "https://t.co/KBiRbS66GG"
+            },
+            {
+              "display_url": "pic.x.com/KBiRbS66GG",
+              "end": 145,
+              "expanded_url": "https://x.com/litztsong/status/2109397486024745469/photo/1",
+              "media_key": "3_2109397447156101120",
+              "start": 122,
+              "url": "https://t.co/KBiRbS66GG"
+            },
+            {
+              "display_url": "pic.x.com/KBiRbS66GG",
+              "end": 145,
+              "expanded_url": "https://x.com/litztsong/status/2109397486024745469/photo/1",
+              "media_key": "3_2109397447156129792",
+              "start": 122,
+              "url": "https://t.co/KBiRbS66GG"
+            },
+            {
+              "display_url": "x.com/h0ka1sek1/stat…",
+              "end": 169,
+              "expanded_url": "https://twitter.com/h0ka1sek1/status/2072196799356665933",
+              "start": 146,
+              "url": "https://t.co/ouhYGsHukQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109397486024745469",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109397447156051968"
+          },
+          {
+            "media_key": "3_2109397447156101120"
+          },
+          {
+            "media_key": "3_2109397447156129792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我的天\n日本反跨的人居然觉得这是在仇恨女性，甚至觉得这是在骂人\n对我这种从小就在审查不严格的年代上百度贴吧的人，这种想法的简直不可思议\n因为这些语言，简直就像身体正被约束带绑着，只能做出软绵绵的回击一样\n在我看来连攻击都算不上，只能算得上谴责\n那年头我在百度贴吧看到的其他人日常是怎么骂人的，是怎么仇恨女性的\n我在我发的第三张图里举个例子（如果是外国人看到的话，可以截图然后翻译文字）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 355,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2072196799356665933",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的天\n日本反跨的人居然觉得这是在仇恨女性，甚至觉得这是在骂人\n对我这种从小就在审查不严格的年代上百度贴吧的人，这种想法的简直不可思议\n因为这些语言，简直就像身体正被约束带绑着，只能做出软绵绵的回击一样\n在我看来连攻击都算不上，只能算得上谴责 https://t.co/KBiRbS66GG https://t.co/ouhYGsHukQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-13T05:53:31.000Z",
+        "description": "「等待並心懷希望吧。」希望大家都好好生活。\n\n理想鄉：@t_subas_a\n\n拜託各位看到任何通知的幫忙轉貼謝啦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 27,
+                "username": "t_subas_a"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bilibili.com/video/BV1oW411…",
+                "end": 23,
+                "expanded_url": "https://www.bilibili.com/video/BV1oW411b7hx/",
+                "start": 0,
+                "url": "https://t.co/BjaOJfWZqU"
+              }
+            ]
+          }
+        },
+        "id": "1878681729407356928",
+        "is_identity_verified": false,
+        "location": "人間邊緣",
+        "most_recent_tweet_id": "2109475974886588802",
+        "name": "祐穂・H",
+        "pinned_tweet_id": "1921895055087841673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878681729407356928/1736909213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1878962553587433472/IIEZXezB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1237,
+          "following_count": 3564,
+          "like_count": 45385,
+          "listed_count": 4,
+          "media_count": 374,
+          "tweet_count": 11999
+        },
+        "url": "https://t.co/BjaOJfWZqU",
+        "username": "HYuusui1999",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-05-09T13:32:01.000Z",
+        "description": "MtX(post surgery)/mentally challenged(schizo)/paliperidone&quetiapine user/ASD/local in Shanghai/anti-imperialism/leftoid/个人群 https://t.co/16lZFMylhh",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+ylr-xPc8qAo4Y…",
+                "end": 149,
+                "expanded_url": "https://t.me/+ylr-xPc8qAo4YTA1",
+                "start": 126,
+                "url": "https://t.co/16lZFMylhh"
+              }
+            ]
+          }
+        },
+        "id": "994208371040337921",
+        "is_identity_verified": false,
+        "location": "Shanghai, china",
+        "most_recent_tweet_id": "2109412904667914418",
+        "name": "litz tsong（利兹）🏳️‍🌈🏳‍⚧",
+        "pinned_tweet_id": "2109053052615528932",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/994208371040337921/1755939838",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1465633050566402056/PVc-1Z7d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3410,
+          "following_count": 2131,
+          "like_count": 3620,
+          "listed_count": 17,
+          "media_count": 1740,
+          "tweet_count": 14716
+        },
+        "url": "",
+        "username": "litztsong",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

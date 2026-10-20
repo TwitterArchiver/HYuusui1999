@@ -1,0 +1,390 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105189075237916672",
+        "3_2105189075225305088"
+      ],
+      "media_source_tweet_id": [
+        "2105189080476893404",
+        "2105189080476893404"
+      ]
+    },
+    "author_id": "1878681729407356928",
+    "conversation_id": "2109479827988443374",
+    "created_at": "2026-10-12T03:02:37.000Z",
+    "display_text_range": [
+      0,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T04:02:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109479827988443374"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2035882965671215104",
+          "start": 3,
+          "username": "amber_medusozoa"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HyUeIWd7sr",
+          "end": 126,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2105189080476893404/photo/1",
+          "media_key": "3_2105189075237916672",
+          "start": 103,
+          "url": "https://t.co/HyUeIWd7sr"
+        },
+        {
+          "display_url": "pic.x.com/HyUeIWd7sr",
+          "end": 126,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2105189080476893404/photo/1",
+          "media_key": "3_2105189075225305088",
+          "start": 103,
+          "url": "https://t.co/HyUeIWd7sr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109479827988443374",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2105189075237916672"
+      },
+      {
+        "media_key": "3_2105189075225305088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 89
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105189080476893404",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @amber_medusozoa: 【转发】紧急寻找劳工权益关注者小五\n\n劳工权益关注者、“恰帕斯东风电视机”（下称“恰帕斯”）公众号的运营者小五，自9月14日起失联至今。亟需关注！请多多转发扩散！ https://t.co/HyUeIWd7sr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105189075237916672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTciT2aW0AAkM56.jpg",
+        "width": 512
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2105189075225305088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTciT2XWYAABvfN.jpg",
+        "width": 682
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105189075237916672",
+            "3_2105189075225305088"
+          ],
+          "media_source_tweet_id": [
+            "2105189080476893404",
+            "2105189080476893404"
+          ]
+        },
+        "author_id": "1878681729407356928",
+        "conversation_id": "2109479827988443374",
+        "created_at": "2026-10-12T03:02:37.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T04:02:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109479827988443374"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2035882965671215104",
+              "start": 3,
+              "username": "amber_medusozoa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HyUeIWd7sr",
+              "end": 126,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2105189080476893404/photo/1",
+              "media_key": "3_2105189075237916672",
+              "start": 103,
+              "url": "https://t.co/HyUeIWd7sr"
+            },
+            {
+              "display_url": "pic.x.com/HyUeIWd7sr",
+              "end": 126,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2105189080476893404/photo/1",
+              "media_key": "3_2105189075225305088",
+              "start": 103,
+              "url": "https://t.co/HyUeIWd7sr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109479827988443374",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105189075237916672"
+          },
+          {
+            "media_key": "3_2105189075225305088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 89
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105189080476893404",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @amber_medusozoa: 【转发】紧急寻找劳工权益关注者小五\n\n劳工权益关注者、“恰帕斯东风电视机”（下称“恰帕斯”）公众号的运营者小五，自9月14日起失联至今。亟需关注！请多多转发扩散！ https://t.co/HyUeIWd7sr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105189075237916672",
+            "3_2105189075225305088"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "conversation_id": "2105189080476893404",
+        "created_at": "2026-09-30T06:52:43.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T07:52:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105189080476893404"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HyUeIWd7sr",
+              "end": 105,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2105189080476893404/photo/1",
+              "media_key": "3_2105189075237916672",
+              "start": 82,
+              "url": "https://t.co/HyUeIWd7sr"
+            },
+            {
+              "display_url": "pic.x.com/HyUeIWd7sr",
+              "end": 105,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2105189080476893404/photo/1",
+              "media_key": "3_2105189075225305088",
+              "start": 82,
+              "url": "https://t.co/HyUeIWd7sr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105189080476893404",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105189075237916672"
+          },
+          {
+            "media_key": "3_2105189075225305088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 45,
+          "impression_count": 38735,
+          "like_count": 305,
+          "quote_count": 9,
+          "reply_count": 32,
+          "retweet_count": 89
+        },
+        "reply_settings": "everyone",
+        "text": "【转发】紧急寻找劳工权益关注者小五\n\n劳工权益关注者、“恰帕斯东风电视机”（下称“恰帕斯”）公众号的运营者小五，自9月14日起失联至今。亟需关注！请多多转发扩散！ https://t.co/HyUeIWd7sr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-13T05:53:31.000Z",
+        "description": "「等待並心懷希望吧。」希望大家都好好生活。\n\n理想鄉：@t_subas_a\n\n拜託各位看到任何通知的幫忙轉貼謝啦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 27,
+                "username": "t_subas_a"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bilibili.com/video/BV1oW411…",
+                "end": 23,
+                "expanded_url": "https://www.bilibili.com/video/BV1oW411b7hx/",
+                "start": 0,
+                "url": "https://t.co/BjaOJfWZqU"
+              }
+            ]
+          }
+        },
+        "id": "1878681729407356928",
+        "is_identity_verified": false,
+        "location": "人間邊緣",
+        "most_recent_tweet_id": "2109479827988443374",
+        "name": "祐穂・H",
+        "pinned_tweet_id": "1921895055087841673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878681729407356928/1736909213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1878962553587433472/IIEZXezB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1237,
+          "following_count": 3568,
+          "like_count": 45419,
+          "listed_count": 4,
+          "media_count": 374,
+          "tweet_count": 12004
+        },
+        "url": "https://t.co/BjaOJfWZqU",
+        "username": "HYuusui1999",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "ଳ #ts #mtf #药娘 / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              },
+              {
+                "end": 14,
+                "start": 11,
+                "tag": "药娘"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 43,
+                "start": 30,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2109460646651642051",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2097782883188424922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096301120717000706/WTDahM4M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12107,
+          "following_count": 1441,
+          "like_count": 12436,
+          "listed_count": 24,
+          "media_count": 546,
+          "tweet_count": 7498
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

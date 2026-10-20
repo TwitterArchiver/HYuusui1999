@@ -1,0 +1,509 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1878681729407356928",
+    "conversation_id": "2108610063858618414",
+    "created_at": "2026-10-12T02:58:20.000Z",
+    "display_text_range": [
+      54,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T03:58:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109478749569744904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "927160197591851008",
+          "start": 0,
+          "username": "alguma_coisa4"
+        },
+        {
+          "end": 24,
+          "id": "1706083668312145920",
+          "start": 15,
+          "username": "joicebso"
+        },
+        {
+          "end": 41,
+          "id": "1840055966525726720",
+          "start": 25,
+          "username": "Jueshengshenlan"
+        },
+        {
+          "end": 53,
+          "id": "597023622",
+          "start": 42,
+          "username": "rqandrade_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/amber_medusozo…",
+          "end": 77,
+          "expanded_url": "https://x.com/amber_medusozoa/status/2097770631366328653?s=20",
+          "start": 54,
+          "url": "https://t.co/i9D0ML0uqJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109478749569744904",
+    "in_reply_to_user_id": "927160197591851008",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2097770631366328653",
+        "type": "quoted"
+      },
+      {
+        "id": "2108643112226861370",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@alguma_coisa4 @joicebso @Jueshengshenlan @rqandrade_ https://t.co/i9D0ML0uqJ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1878681729407356928",
+        "conversation_id": "2108610063858618414",
+        "created_at": "2026-10-12T02:58:20.000Z",
+        "display_text_range": [
+          54,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T03:58:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109478749569744904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "927160197591851008",
+              "start": 0,
+              "username": "alguma_coisa4"
+            },
+            {
+              "end": 24,
+              "id": "1706083668312145920",
+              "start": 15,
+              "username": "joicebso"
+            },
+            {
+              "end": 41,
+              "id": "1840055966525726720",
+              "start": 25,
+              "username": "Jueshengshenlan"
+            },
+            {
+              "end": 53,
+              "id": "597023622",
+              "start": 42,
+              "username": "rqandrade_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 77,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2097770631366328653?s=20",
+              "start": 54,
+              "url": "https://t.co/i9D0ML0uqJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109478749569744904",
+        "in_reply_to_user_id": "927160197591851008",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2097770631366328653",
+            "type": "quoted"
+          },
+          {
+            "id": "2108643112226861370",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@alguma_coisa4 @joicebso @Jueshengshenlan @rqandrade_ https://t.co/i9D0ML0uqJ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "927160197591851008",
+        "conversation_id": "2108610063858618414",
+        "created_at": "2026-10-09T19:37:49.000Z",
+        "display_text_range": [
+          39,
+          178
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T20:37:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108643112226861370"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1706083668312145920",
+              "start": 0,
+              "username": "joicebso"
+            },
+            {
+              "end": 26,
+              "id": "1840055966525726720",
+              "start": 10,
+              "username": "Jueshengshenlan"
+            },
+            {
+              "end": 38,
+              "id": "597023622",
+              "start": 27,
+              "username": "rqandrade_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108643112226861370",
+        "in_reply_to_user_id": "1706083668312145920",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1897,
+          "like_count": 38,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108642766779748381",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@joicebso @Jueshengshenlan @rqandrade_ Imagino como deve ser a vida de uma pessoa LGBT na china, se aqui já tem suas dificuldades, mesmo com relativa aceitação e proteção mínima."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2097770631366328653",
+        "created_at": "2026-09-09T19:34:27.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-09T20:34:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2097770631366328653"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2097770631366328653",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 645,
+                "id": "20007447",
+                "start": 640,
+                "username": "wgsi"
+              }
+            ]
+          },
+          "text": "[Long Thread] Hello everyone. Recent controversies over transphobia among Chinese lesbians have drawn international attention, and I’ve received numerous messages from people who are curious/concerned about the current living conditions of trans women in China. I wish to take this opportunity to explain the structural oppression and struggles for survival that trans women in China currently face. The target audience of this thread includes fellow trans people and allies around the world and to cis people who view us with skepticism or outright hostility. My name is amber. I am a trans woman who grew up in China and a PhD student at @wgsi. My research focuses on transfem community history in China since 1980. This is a long thread. Please feel free to repost, bookmark, save, and share it on other platforms. I will also update it in response to feedback.\n各位好。近期，中国女同的恐跨争议在推特上引起了国际关注，有许多人都对中国跨性别女性的生存状况感到好奇和担忧，也有部分人对我们受到的压迫嗤之以鼻。因此，我希望借此机会介绍中国跨性别女性目前面临的结构性压迫和生存困境。本帖的目标受众既包括来自世界各地的同类和友跨人士，也包括那些对我们心生怀疑乃至抱着明确敌意的顺性别者们。我是amber，是一名在中国长大的跨性别女性，也是多伦多大学性别研究系（WGSI）的博士生；我的研究方向是1980年之后的中国跨性别女性社群历史。本贴较长，大家可以任意转发收藏保存并传播，我也会基于后续反馈对此贴进行更新。1/10"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2306,
+          "impression_count": 279515,
+          "like_count": 3477,
+          "quote_count": 53,
+          "reply_count": 25,
+          "retweet_count": 924
+        },
+        "reply_settings": "everyone",
+        "text": "[Long Thread] Hello everyone. Recent controversies over transphobia among Chinese lesbians have drawn international attention, and I’ve received numerous messages from people who are curious/concerned about the current living conditions of trans women in China. I wish to take"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-13T05:53:31.000Z",
+        "description": "「等待並心懷希望吧。」希望大家都好好生活。\n\n理想鄉：@t_subas_a\n\n拜託各位看到任何通知的幫忙轉貼謝啦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 27,
+                "username": "t_subas_a"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bilibili.com/video/BV1oW411…",
+                "end": 23,
+                "expanded_url": "https://www.bilibili.com/video/BV1oW411b7hx/",
+                "start": 0,
+                "url": "https://t.co/BjaOJfWZqU"
+              }
+            ]
+          }
+        },
+        "id": "1878681729407356928",
+        "is_identity_verified": false,
+        "location": "人間邊緣",
+        "most_recent_tweet_id": "2109478749569744904",
+        "name": "祐穂・H",
+        "pinned_tweet_id": "1921895055087841673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878681729407356928/1736909213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1878962553587433472/IIEZXezB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1237,
+          "following_count": 3568,
+          "like_count": 45404,
+          "listed_count": 4,
+          "media_count": 374,
+          "tweet_count": 12001
+        },
+        "url": "https://t.co/BjaOJfWZqU",
+        "username": "HYuusui1999",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-11-05T13:06:31.000Z",
+        "description": "26 (d)ele.\n\nengenheiro de dados\n\nformado em ADS pelo SENAC.\n\nfalando besteiras, nerdicies e coisas de dados",
+        "id": "927160197591851008",
+        "is_identity_verified": false,
+        "location": "Teresina, Brasil",
+        "most_recent_tweet_id": "2109376012299690357",
+        "name": "Alguma_Coisa vai de 13 com ódio!",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/927160197591851008/1735912599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1875179021203333120/VE3ShZuz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 1785,
+          "like_count": 42295,
+          "listed_count": 1,
+          "media_count": 575,
+          "tweet_count": 28587
+        },
+        "url": "",
+        "username": "alguma_coisa4",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-24T23:11:37.000Z",
+        "description": "",
+        "id": "1706083668312145920",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109428521919455733",
+        "name": "Jo1c3 ⚢ 🚩",
+        "pinned_tweet_id": "2002442463139803565",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1706083668312145920/1789444340",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099707474181840896/UYWRelep_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 115,
+          "following_count": 130,
+          "like_count": 51163,
+          "listed_count": 0,
+          "media_count": 406,
+          "tweet_count": 5877
+        },
+        "url": "",
+        "username": "joicebso",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "ଳ #ts #mtf #药娘 / 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              },
+              {
+                "end": 14,
+                "start": 11,
+                "tag": "药娘"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 43,
+                "start": 30,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2109460646651642051",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2097782883188424922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096301120717000706/WTDahM4M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12107,
+          "following_count": 1441,
+          "like_count": 12436,
+          "listed_count": 24,
+          "media_count": 546,
+          "tweet_count": 7498
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-28T15:48:30.000Z",
+        "description": "红色的旗帜，一定会在全球飘扬！",
+        "id": "1840055966525726720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109443404270637108",
+        "name": "链条",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1840055966525726720/1774234573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035913469111975936/xKiAiVSP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25444,
+          "following_count": 7349,
+          "like_count": 219210,
+          "listed_count": 140,
+          "media_count": 1823,
+          "tweet_count": 32544
+        },
+        "url": "",
+        "username": "Jueshengshenlan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-06-02T00:44:55.000Z",
+        "description": "this is a simulation",
+        "id": "597023622",
+        "is_identity_verified": false,
+        "location": "São Paulo, Brasil",
+        "most_recent_tweet_id": "2109478627528098216",
+        "name": "raquel andrade",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/597023622/1688785024",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1822876607641477120/ChoJzScw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 1539,
+          "like_count": 172572,
+          "listed_count": 2,
+          "media_count": 785,
+          "tweet_count": 16894
+        },
+        "url": "",
+        "username": "rqandrade_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
