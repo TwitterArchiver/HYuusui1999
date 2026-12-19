@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117084172271624192",
+        "3_2117084172250673152"
+      ],
+      "media_source_tweet_id": [
+        "2117084180266066193",
+        "2117084180266066193"
+      ]
+    },
+    "author_id": "1878681729407356928",
+    "conversation_id": "2117214366819123385",
+    "created_at": "2026-11-02T11:16:55.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T12:16:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117214366819123385"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1863821756932472832",
+          "start": 3,
+          "username": "shuo_zi27516"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tAmPro69CS",
+          "end": 52,
+          "expanded_url": "https://x.com/shuo_zi27516/status/2117084180266066193/photo/1",
+          "media_key": "3_2117084172271624192",
+          "start": 29,
+          "url": "https://t.co/tAmPro69CS"
+        },
+        {
+          "display_url": "pic.x.com/tAmPro69CS",
+          "end": 52,
+          "expanded_url": "https://x.com/shuo_zi27516/status/2117084180266066193/photo/1",
+          "media_key": "3_2117084172250673152",
+          "start": 29,
+          "url": "https://t.co/tAmPro69CS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117214366819123385",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117084172271624192"
+      },
+      {
+        "media_key": "3_2117084172250673152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117084180266066193",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shuo_zi27516: 救救我吧 吃不上饭了 https://t.co/tAmPro69CS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2117084172271624192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWFk1n_aIAAgkkJ.jpg",
+        "width": 1152
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2117084172250673152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWFk1n6acAAaPbh.jpg",
+        "width": 1366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117084172271624192",
+            "3_2117084172250673152"
+          ],
+          "media_source_tweet_id": [
+            "2117084180266066193",
+            "2117084180266066193"
+          ]
+        },
+        "author_id": "1878681729407356928",
+        "conversation_id": "2117214366819123385",
+        "created_at": "2026-11-02T11:16:55.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T12:16:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117214366819123385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1863821756932472832",
+              "start": 3,
+              "username": "shuo_zi27516"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tAmPro69CS",
+              "end": 52,
+              "expanded_url": "https://x.com/shuo_zi27516/status/2117084180266066193/photo/1",
+              "media_key": "3_2117084172271624192",
+              "start": 29,
+              "url": "https://t.co/tAmPro69CS"
+            },
+            {
+              "display_url": "pic.x.com/tAmPro69CS",
+              "end": 52,
+              "expanded_url": "https://x.com/shuo_zi27516/status/2117084180266066193/photo/1",
+              "media_key": "3_2117084172250673152",
+              "start": 29,
+              "url": "https://t.co/tAmPro69CS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117214366819123385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117084172271624192"
+          },
+          {
+            "media_key": "3_2117084172250673152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117084180266066193",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shuo_zi27516: 救救我吧 吃不上饭了 https://t.co/tAmPro69CS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117084172271624192",
+            "3_2117084172250673152"
+          ]
+        },
+        "author_id": "1863821756932472832",
+        "conversation_id": "2117084180266066193",
+        "created_at": "2026-11-02T02:39:36.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T03:39:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117084180266066193"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tAmPro69CS",
+              "end": 34,
+              "expanded_url": "https://x.com/shuo_zi27516/status/2117084180266066193/photo/1",
+              "media_key": "3_2117084172271624192",
+              "start": 11,
+              "url": "https://t.co/tAmPro69CS"
+            },
+            {
+              "display_url": "pic.x.com/tAmPro69CS",
+              "end": 34,
+              "expanded_url": "https://x.com/shuo_zi27516/status/2117084180266066193/photo/1",
+              "media_key": "3_2117084172250673152",
+              "start": 11,
+              "url": "https://t.co/tAmPro69CS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117084180266066193",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117084172271624192"
+          },
+          {
+            "media_key": "3_2117084172250673152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "救救我吧 吃不上饭了 https://t.co/tAmPro69CS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-13T05:53:31.000Z",
+        "description": "「等待並心懷希望吧。」希望大家都好好生活。\n\n理想鄉：@t_subas_a\n\n拜託各位看到任何通知的幫忙轉貼謝啦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 27,
+                "username": "t_subas_a"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bilibili.com/video/BV1oW411…",
+                "end": 23,
+                "expanded_url": "https://www.bilibili.com/video/BV1oW411b7hx/",
+                "start": 0,
+                "url": "https://t.co/BjaOJfWZqU"
+              }
+            ]
+          }
+        },
+        "id": "1878681729407356928",
+        "is_identity_verified": false,
+        "location": "人間邊緣",
+        "most_recent_tweet_id": "2117214366819123385",
+        "name": "祐穂・H",
+        "pinned_tweet_id": "1921895055087841673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878681729407356928/1736909213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1878962553587433472/IIEZXezB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1250,
+          "following_count": 3579,
+          "like_count": 45149,
+          "listed_count": 4,
+          "media_count": 374,
+          "tweet_count": 12007
+        },
+        "url": "https://t.co/BjaOJfWZqU",
+        "username": "HYuusui1999",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-03T05:45:42.000Z",
+        "description": "無鹽麵，無顏面，無言麵\n本是清湯無鹽麵，淚落碗中方覺鹹\n何需鹽，何需言，何需顏\n何需濁酒赴歡筵，細嚼方知麥自甜",
+        "id": "1863821756932472832",
+        "is_identity_verified": false,
+        "location": "天國",
+        "most_recent_tweet_id": "2117086018834997360",
+        "name": "王若琳 🏳‍⚧️🍥",
+        "pinned_tweet_id": "2110392269891404072",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1863821756932472832/1733721823",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104171362768285696/xALY4ye6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 894,
+          "following_count": 231,
+          "like_count": 78,
+          "listed_count": 6,
+          "media_count": 49,
+          "tweet_count": 1278
+        },
+        "url": "",
+        "username": "shuo_zi27516",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

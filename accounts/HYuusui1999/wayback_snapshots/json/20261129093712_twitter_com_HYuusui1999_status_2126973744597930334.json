@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1878681729407356928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for all fields of study, e.g., futurology, microbiology ",
+          "id": "164",
+          "name": "Fields of study"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      }
+    ],
+    "conversation_id": "2126973744597930334",
+    "created_at": "2026-11-29T09:37:12.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T10:37:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126973744597930334"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2086700058670403584",
+          "start": 3,
+          "username": "Woodenmaniy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126973744597930334",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126709050469654579",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Woodenmaniy: · 国家卫健委的禁令：我国卫健委已明确禁止开展性取向矫正（扭转）治疗，并指出同性恋不属于精神疾病。任何声称能“调整”性取向的干预，在医疗法规层面都是不被允许的。\n· 专业伦理的底线：《中国心理学会临床与咨询心理学工作伦理守则（第二版）》明确规定…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2652,
+        "media_key": "3_2126709038629158912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOWmlQagAAAC84.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1878681729407356928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2126973744597930334",
+        "created_at": "2026-11-29T09:37:12.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:37:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126973744597930334"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2086700058670403584",
+              "start": 3,
+              "username": "Woodenmaniy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126973744597930334",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126709050469654579",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Woodenmaniy: · 国家卫健委的禁令：我国卫健委已明确禁止开展性取向矫正（扭转）治疗，并指出同性恋不属于精神疾病。任何声称能“调整”性取向的干预，在医疗法规层面都是不被允许的。\n· 专业伦理的底线：《中国心理学会临床与咨询心理学工作伦理守则（第二版）》明确规定…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126709038629158912"
+          ]
+        },
+        "author_id": "2086700058670403584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2126709050469654579",
+        "created_at": "2026-11-28T16:05:24.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T17:05:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126709050469654579"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WRxBArkp5o",
+              "end": 165,
+              "expanded_url": "https://x.com/Woodenmaniy/status/2126709050469654579/photo/1",
+              "media_key": "3_2126709038629158912",
+              "start": 142,
+              "url": "https://t.co/WRxBArkp5o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126709050469654579",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126709038629158912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 2736,
+          "like_count": 119,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "· 国家卫健委的禁令：我国卫健委已明确禁止开展性取向矫正（扭转）治疗，并指出同性恋不属于精神疾病。任何声称能“调整”性取向的干预，在医疗法规层面都是不被允许的。\n· 专业伦理的底线：《中国心理学会临床与咨询心理学工作伦理守则（第二版）》明确规定，心理师不得因性取向等因素歧视寻求…… https://t.co/WRxBArkp5o"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-13T05:53:31.000Z",
+        "description": "「等待並心懷希望吧。」希望大家都好好生活。\n\n理想鄉：@t_subas_a\n\n拜託各位看到任何通知的幫忙轉貼謝啦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 27,
+                "username": "t_subas_a"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bilibili.com/video/BV1oW411…",
+                "end": 23,
+                "expanded_url": "https://www.bilibili.com/video/BV1oW411b7hx/",
+                "start": 0,
+                "url": "https://t.co/BjaOJfWZqU"
+              }
+            ]
+          }
+        },
+        "id": "1878681729407356928",
+        "is_identity_verified": false,
+        "location": "人間邊緣",
+        "most_recent_tweet_id": "2126973744597930334",
+        "name": "祐穂・H",
+        "pinned_tweet_id": "1921895055087841673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878681729407356928/1736909213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1878962553587433472/IIEZXezB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1248,
+          "following_count": 3631,
+          "like_count": 45360,
+          "listed_count": 4,
+          "media_count": 374,
+          "tweet_count": 12049
+        },
+        "url": "https://t.co/BjaOJfWZqU",
+        "username": "HYuusui1999",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T06:30:14.000Z",
+        "description": "2011.1.22/郑州/学生/直接叫我木木/欢迎聊天，任何话题/不od不割手无酒无烟/抑郁中度/   /做题入/仅反极端、降智群体/不见证，文明交流/淡推中\n好好爱自己\n一般都会fo的~\nQ：3779821957\n防炸@mulinmuran",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 121,
+                "start": 110,
+                "username": "mulinmuran"
+              }
+            ]
+          }
+        },
+        "id": "2086700058670403584",
+        "is_identity_verified": false,
+        "location": "Zhengzhou，Henan（PRC）",
+        "most_recent_tweet_id": "2126963960704569601",
+        "name": "木里木人",
+        "pinned_tweet_id": "2126709050469654579",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086700058670403584/1787592506",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098606536688115712/t_ccY9aN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 511,
+          "following_count": 1318,
+          "like_count": 21374,
+          "listed_count": 0,
+          "media_count": 197,
+          "tweet_count": 3364
+        },
+        "url": "",
+        "username": "Woodenmaniy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

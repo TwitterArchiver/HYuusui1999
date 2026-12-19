@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1878681729407356928",
+    "conversation_id": "2126233914943689044",
+    "created_at": "2026-11-28T10:24:35.000Z",
+    "display_text_range": [
+      17,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T11:24:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126623281914737019"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1084445859410894848",
+          "start": 0,
+          "username": "Burningstone323"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126623281914737019",
+    "in_reply_to_user_id": "1084445859410894848",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126600534056652981",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Burningstone323 已经看不懂在干什么了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1878681729407356928",
+        "conversation_id": "2126233914943689044",
+        "created_at": "2026-11-28T10:24:35.000Z",
+        "display_text_range": [
+          17,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:24:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126623281914737019"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1084445859410894848",
+              "start": 0,
+              "username": "Burningstone323"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126623281914737019",
+        "in_reply_to_user_id": "1084445859410894848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126600534056652981",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Burningstone323 已经看不懂在干什么了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1084445859410894848",
+        "conversation_id": "2126233914943689044",
+        "created_at": "2026-11-28T08:54:12.000Z",
+        "display_text_range": [
+          29,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:54:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126600534056652981"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1071094209749417984",
+              "start": 0,
+              "username": "BeiyanNa3AlF6"
+            },
+            {
+              "end": 28,
+              "id": "164224930",
+              "start": 15,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126600534056652981",
+        "in_reply_to_user_id": "1071094209749417984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 844,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126446749057482889",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BeiyanNa3AlF6 @MinakoOikawa 5000也不算小钱吧。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-13T05:53:31.000Z",
+        "description": "「等待並心懷希望吧。」希望大家都好好生活。\n\n理想鄉：@t_subas_a\n\n拜託各位看到任何通知的幫忙轉貼謝啦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 27,
+                "username": "t_subas_a"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bilibili.com/video/BV1oW411…",
+                "end": 23,
+                "expanded_url": "https://www.bilibili.com/video/BV1oW411b7hx/",
+                "start": 0,
+                "url": "https://t.co/BjaOJfWZqU"
+              }
+            ]
+          }
+        },
+        "id": "1878681729407356928",
+        "is_identity_verified": false,
+        "location": "人間邊緣",
+        "most_recent_tweet_id": "2126623281914737019",
+        "name": "祐穂・H",
+        "pinned_tweet_id": "1921895055087841673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878681729407356928/1736909213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1878962553587433472/IIEZXezB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1246,
+          "following_count": 3614,
+          "like_count": 45272,
+          "listed_count": 4,
+          "media_count": 374,
+          "tweet_count": 12038
+        },
+        "url": "https://t.co/BjaOJfWZqU",
+        "username": "HYuusui1999",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-13T13:43:35.000Z",
+        "description": "蓝妈赛高/目前还是平平无奇的普通人/医学绝赞在读中/精神状态良好包不是地雷的/Take care yourself and be well/请友好的对待你的鳞状上皮细胞，除非他具有异型性或者出现在了不该出现的地方\n因对象od死亡致ptsd，极度反o",
+        "id": "1084445859410894848",
+        "is_identity_verified": false,
+        "location": "hospital",
+        "most_recent_tweet_id": "2126600534056652981",
+        "name": "一颗打火石",
+        "pinned_tweet_id": "1174959826503233537",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1084445859410894848/1658912209",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1549439556570624005/zSP2TpRS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 276,
+          "following_count": 485,
+          "like_count": 4619,
+          "listed_count": 1,
+          "media_count": 54,
+          "tweet_count": 2101
+        },
+        "url": "",
+        "username": "Burningstone323",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-07T17:28:54.000Z",
+        "description": "MtX-MtF振荡器，member of @MtFwiki ，Linux主线维护者。我吃糖手术但我是好友跨顺男，木饭桶/INTP/Ingress/HAM/NixOS/中文 Vocaloid/索尼大法好。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "MtFwiki"
+              }
+            ]
+          }
+        },
+        "id": "1071094209749417984",
+        "is_identity_verified": false,
+        "location": "Rhineland-Palatinate, Germany",
+        "most_recent_tweet_id": "2126446749057482889",
+        "name": "北雁 Na₃AlF₆🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1071094209749417984/1665993846",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1620498439485403137/zPt4c0Rp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2184,
+          "following_count": 1391,
+          "like_count": 118849,
+          "listed_count": 14,
+          "media_count": 307,
+          "tweet_count": 7031
+        },
+        "url": "",
+        "username": "BeiyanNa3AlF6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

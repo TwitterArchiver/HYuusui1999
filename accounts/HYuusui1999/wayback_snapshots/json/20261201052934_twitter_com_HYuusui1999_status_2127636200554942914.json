@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1878681729407356928",
+    "conversation_id": "2126621009470214552",
+    "created_at": "2026-12-01T05:29:34.000Z",
+    "display_text_range": [
+      11,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T06:29:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127636200554942914"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2122725931597070340",
+          "start": 0,
+          "username": "_Ristuki_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127636200554942914",
+    "in_reply_to_user_id": "2122725931597070340",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126621009470214552",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_Ristuki_ 吓哭了，那次下厨到底加了多少酱油"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1878681729407356928",
+        "conversation_id": "2126621009470214552",
+        "created_at": "2026-12-01T05:29:34.000Z",
+        "display_text_range": [
+          11,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T06:29:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127636200554942914"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2122725931597070340",
+              "start": 0,
+              "username": "_Ristuki_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127636200554942914",
+        "in_reply_to_user_id": "2122725931597070340",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126621009470214552",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_Ristuki_ 吓哭了，那次下厨到底加了多少酱油"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2122725931597070340",
+        "conversation_id": "2126621009470214552",
+        "created_at": "2026-11-28T10:15:34.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:15:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126621009470214552"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/diueric/status…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/diueric/status/2126475660893864003",
+              "start": 27,
+              "url": "https://t.co/MkFzsnsRUo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126621009470214552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 95,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126475660893864003",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "出海天酱油 只用了一次 还剩下三分之二瓶 1.5欧出 https://t.co/MkFzsnsRUo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-13T05:53:31.000Z",
+        "description": "「等待並心懷希望吧。」希望大家都好好生活。\n\n理想鄉：@t_subas_a\n\n拜託各位看到任何通知的幫忙轉貼謝啦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 27,
+                "username": "t_subas_a"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bilibili.com/video/BV1oW411…",
+                "end": 23,
+                "expanded_url": "https://www.bilibili.com/video/BV1oW411b7hx/",
+                "start": 0,
+                "url": "https://t.co/BjaOJfWZqU"
+              }
+            ]
+          }
+        },
+        "id": "1878681729407356928",
+        "is_identity_verified": false,
+        "location": "人間邊緣",
+        "most_recent_tweet_id": "2127636200554942914",
+        "name": "祐穂・H",
+        "pinned_tweet_id": "1921895055087841673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878681729407356928/1736909213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1878962553587433472/IIEZXezB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1275,
+          "following_count": 3683,
+          "like_count": 45537,
+          "listed_count": 4,
+          "media_count": 375,
+          "tweet_count": 12108
+        },
+        "url": "https://t.co/BjaOJfWZqU",
+        "username": "HYuusui1999",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-17T16:19:46.000Z",
+        "description": "艦これ 柱島泊地",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "whofvckingcares.com",
+                "end": 23,
+                "expanded_url": "http://whofvckingcares.com",
+                "start": 0,
+                "url": "https://t.co/GqXdomSn1U"
+              }
+            ]
+          }
+        },
+        "id": "2122725931597070340",
+        "is_identity_verified": false,
+        "location": "Osaka-shi Tennoji-ku, Osaka",
+        "most_recent_tweet_id": "2126730787135557824",
+        "name": "好想喝喜茶",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122725931597070340/1795007202",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122727561797275649/W9LWqK_e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 43,
+          "like_count": 142,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 44
+        },
+        "url": "https://t.co/GqXdomSn1U",
+        "username": "_Ristuki_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

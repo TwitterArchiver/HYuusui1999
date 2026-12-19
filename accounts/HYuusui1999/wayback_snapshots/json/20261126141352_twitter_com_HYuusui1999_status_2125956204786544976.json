@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1878681729407356928",
+    "conversation_id": "2125425629789311436",
+    "created_at": "2026-11-26T14:13:52.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T15:13:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125956204786544976"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2405393725",
+          "start": 0,
+          "username": "sokyuuzenn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125956204786544976",
+    "in_reply_to_user_id": "2405393725",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125425629789311436",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sokyuuzenn 打扰您，请问方便私信吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1878681729407356928",
+        "conversation_id": "2125425629789311436",
+        "created_at": "2026-11-26T14:13:52.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T15:13:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125956204786544976"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2405393725",
+              "start": 0,
+              "username": "sokyuuzenn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125956204786544976",
+        "in_reply_to_user_id": "2405393725",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125425629789311436",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sokyuuzenn 打扰您，请问方便私信吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2405393725",
+        "conversation_id": "2125425629789311436",
+        "created_at": "2026-11-25T03:05:33.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T04:05:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125425629789311436"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sokyuuzenn/sta…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/sokyuuzenn/status/2125424579938259279",
+              "start": 21,
+              "url": "https://t.co/wLqSoj3jod"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125425629789311436",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 98,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125424579938259279",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我们还不擅长创造一个没有软弱和坚强的世界 https://t.co/wLqSoj3jod"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-13T05:53:31.000Z",
+        "description": "「等待並心懷希望吧。」希望大家都好好生活。\n\n理想鄉：@t_subas_a\n\n拜託各位看到任何通知的幫忙轉貼謝啦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 27,
+                "username": "t_subas_a"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bilibili.com/video/BV1oW411…",
+                "end": 23,
+                "expanded_url": "https://www.bilibili.com/video/BV1oW411b7hx/",
+                "start": 0,
+                "url": "https://t.co/BjaOJfWZqU"
+              }
+            ]
+          }
+        },
+        "id": "1878681729407356928",
+        "is_identity_verified": false,
+        "location": "人間邊緣",
+        "most_recent_tweet_id": "2125956204786544976",
+        "name": "祐穂・H",
+        "pinned_tweet_id": "1921895055087841673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878681729407356928/1736909213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1878962553587433472/IIEZXezB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1250,
+          "following_count": 3599,
+          "like_count": 45205,
+          "listed_count": 4,
+          "media_count": 374,
+          "tweet_count": 12032
+        },
+        "url": "https://t.co/BjaOJfWZqU",
+        "username": "HYuusui1999",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-03-23T00:54:10.000Z",
+        "description": "野芳傷逝，纔覺宛在；麋杳殄夷，軫念殊深\nRLE:2003.09~2004.08（不足一年）\nHRT:2011.06~2011.06（仅一天）\nFeminist Killjoy：不能把某一部分女性的经验冒充为所有女性的经验\n希望所有的团伙都能至少盗亦有道",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ruthsame.github.io",
+                "end": 23,
+                "expanded_url": "https://ruthsame.github.io/",
+                "start": 0,
+                "url": "https://t.co/meZO6pfCiT"
+              }
+            ]
+          }
+        },
+        "id": "2405393725",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125798108844245202",
+        "name": "Ruth 翕然",
+        "pinned_tweet_id": "2099480602747732197",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2405393725/1774449870",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027753570280628224/WgaQfV1A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 239,
+          "following_count": 90,
+          "like_count": 26821,
+          "listed_count": 2,
+          "media_count": 37,
+          "tweet_count": 1064
+        },
+        "url": "https://t.co/meZO6pfCiT",
+        "username": "sokyuuzenn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
